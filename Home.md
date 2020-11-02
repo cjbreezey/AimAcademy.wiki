@@ -1,1 +1,1 @@
-# Welcome to the AimAcademy wiki!
+## # Welcome to the AimAcademy wiki!
